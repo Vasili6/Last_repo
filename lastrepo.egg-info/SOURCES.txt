@@ -1,0 +1,7 @@
+README.md
+setup.py
+lastrepo/__init__.py
+lastrepo.egg-info/PKG-INFO
+lastrepo.egg-info/SOURCES.txt
+lastrepo.egg-info/dependency_links.txt
+lastrepo.egg-info/top_level.txt
